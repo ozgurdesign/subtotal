@@ -4,6 +4,8 @@ A Mac app that adds up your subscriptions.
 
 **[Download the latest version](https://github.com/ozgurdesign/subtotal/releases/latest)** · [ozgur.ca](https://ozgur.ca/projects/subtotal)
 
+![Subtotal for macOS](screenshots/subtotal.gif)
+
 ## What it does
 
 The menu bar shows what your subscriptions cost per month, and its panel lists the next five renewals. The window shows them as a list or on a calendar. Before each renewal a reminder asks whether to keep the subscription. **Cancel Now** opens the cancel page you saved for it, and **I Cancelled It** moves it to your history, where it stays for a year.
